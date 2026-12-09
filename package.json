@@ -1,0 +1,14 @@
+{
+  "name": "formosa-turnabout",
+  "version": "1.0.0",
+  "description": "《島嶼逆轉：思辨法庭》— 致敬逆轉裁判演出風格的台灣公共議題多視角辯論網頁遊戲",
+  "license": "MIT",
+  "homepage": "https://lonely0921.github.io/formosa-turnabout/",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "serve": "python3 -m http.server 5173 --bind 127.0.0.1 --directory dist"
+  }
+}
